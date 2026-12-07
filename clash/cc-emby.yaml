@@ -1,8 +1,5 @@
 # 来源：https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Emby.list
 payload:
-  - DOMAIN-SUFFIX,coemn.com
-  - DOMAIN-SUFFIX,cc.embycc.link
-  - DOMAIN-SUFFIX,carryz.net
   - DOMAIN-SUFFIX,uhdnow.com
   - DOMAIN-SUFFIX,emby.moe
   - DOMAIN-SUFFIX,xxlb.net
