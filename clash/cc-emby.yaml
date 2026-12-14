@@ -21,4 +21,4 @@ payload:
   - DOMAIN-SUFFIX,thxnk.cc
   - IP-CIDR,152.53.243.160/32
   - DOMAIN-SUFFIX,ccemby.eu.org
-  - DOMAIN-SUFFIX,play.ccisp.eu.org
+#  - DOMAIN-SUFFIX,play.ccisp.eu.org
